@@ -12,6 +12,8 @@ A port of the RPG Gods Greek add-on to the **1.20.1 data pack format** (pack_for
 | Perks | 217 |
 
 ## Install
+
+Download: [greek-datapack-1.20.1.zip](https://github.com/Rinko1231/RPG-Gods-ReBelieve/releases/download/greek-1.20.1/greek-datapack-1.20.1.zip)
 1. Download or clone the repository.
 2. Copy the datapacks/greek folder into saves/<world>/datapacks/ (single player) or world/datapacks/ (server).
 3. Re-open the world or run /reload.

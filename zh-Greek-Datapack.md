@@ -12,6 +12,8 @@ RPG Gods 希腊神话附加包，已转换为 **1.20.1 数据包格式**（pack_
 | 恩赐 | 217 |
 
 ## 安装
+
+Download: [greek-datapack-1.20.1.zip](https://github.com/Rinko1231/RPG-Gods-ReBelieve/releases/download/greek-1.20.1/greek-datapack-1.20.1.zip)
 1. 下载或克隆仓库。
 2. 把 datapacks/greek 文件夹放进 saves/<世界>/datapacks/（单人）或 world/datapacks/（服务器）。
 3. 重新进入世界，或执行 /reload。
