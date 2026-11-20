@@ -9,6 +9,7 @@ RPG Gods 是一个数据驱动的神祇与信仰模组：神祇、神坛、供�
 * [恩宠、命令与配置](zh-Favor)
 * [从 1.19 数据包迁移](zh-Migration)
 * [希腊神话数据包](zh-Greek-Datapack)
+* [铁魔法联动](zh-Irons-Spellbooks)
 
 ## 源码与下载
 * 模组源码（本 Fork）：https://github.com/Rinko1231/RPG-Gods-ReBelieve

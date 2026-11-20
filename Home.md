@@ -9,10 +9,12 @@ RPG Gods adds data-driven gods, goddesses and worship systems. Deities, altars, 
 * [Favor, commands & config](Favor)
 * [Migrating a 1.19 data pack](Migration)
 * [Greek mythology data pack](Greek-Datapack)
+* [Iron's Spellbooks integration](Irons-Spellbooks)
 
 ## Source and downloads
 * Mod source (this fork): https://github.com/Rinko1231/RPG-Gods-ReBelieve
 * Greek data pack: https://github.com/Rinko1231/RPG-Gods-ReBelieve/tree/ReBelieve-1.20.1/datapacks/greek
+* Greek data pack release: https://github.com/Rinko1231/RPG-Gods-ReBelieve/releases/tag/greek-1.20.1
 * Example data pack: https://github.com/Rinko1231/RPG-Gods-ReBelieve/tree/ReBelieve-1.20.1/examples/rpg-gods-example
 * Porting notes: https://github.com/Rinko1231/RPG-Gods-ReBelieve/blob/ReBelieve-1.20.1/PORTING.md
 

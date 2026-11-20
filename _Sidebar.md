@@ -9,6 +9,7 @@
 * [Favor & commands](Favor)
 * [Migration](Migration)
 * [Greek data pack](Greek-Datapack)
+* [Iron's Spellbooks](Irons-Spellbooks)
 
 ### 中文
 * [首页](zh-Home)
@@ -21,3 +22,4 @@
 * [恩宠与命令](zh-Favor)
 * [迁移](zh-Migration)
 * [希腊数据包](zh-Greek-Datapack)
+* [铁魔法联动](zh-Irons-Spellbooks)
