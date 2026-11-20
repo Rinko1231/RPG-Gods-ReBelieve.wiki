@@ -19,7 +19,7 @@ The integration turns Iron's spell events into ordinary RPG Gods perk conditions
 "condition": { "type": "rpggods:spell_heal", "min_amount": 4 }
 `
 
-The perk decides what happens (for example a pggods:favor action), so favor gain, thresholds and cooldowns are data-driven. These perks appear in the favor GUI's **Perks** tab with their condition/action tooltips, so no separate tab is needed. spell is optional; min_amount/max_amount are optional and compare the event amount (spell damage is the pre-armor amount from Iron's event).
+The perk decides what happens (for example a pggods:favor action), so favor gain, thresholds and cooldowns are data-driven. These perks appear in the favor GUI's **Spells** tab with their condition/action tooltips. spell is optional; min_amount/max_amount are optional and compare the event amount (spell damage is the pre-armor amount from Iron's event).
 
 ## Attribute action
 

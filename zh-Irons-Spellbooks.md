@@ -19,7 +19,7 @@
 "condition": { "type": "rpggods:spell_heal", "min_amount": 4 }
 `
 
-真正做什么由恩赐决定（例如 pggods:favor 动作），所以加恩宠、阈值和冷却都是数据驱动的。这些恩赐会出现在恩宠界面的**恩赐**页，tooltip 显示条件与动作，不需要单独加 tab。spell 可选；min_amount/max_amount 可选，用于比较事件数值（法术伤害使用铁魔法事件中护甲减免前的数值）。
+真正做什么由恩赐决定（例如 pggods:favor 动作），所以加恩宠、阈值和冷却都是数据驱动的。这些恩赐会出现在恩宠界面的**法术**页，tooltip 显示条件与动作。spell 可选；min_amount/max_amount 可选，用于比较事件数值（法术伤害使用铁魔法事件中护甲减免前的数值）。
 
 ## 属性动作
 
