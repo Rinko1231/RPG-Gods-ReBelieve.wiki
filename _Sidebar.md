@@ -1,0 +1,23 @@
+### RPG Gods 1.20.1
+* [Home](Home)
+* [Overview](Overview)
+* [Data packs](Data-Packs)
+* [Deities](Deities)
+* [Altars](Altars)
+* [Offerings & sacrifices](Offerings-and-Sacrifices)
+* [Perks](Perks)
+* [Favor & commands](Favor)
+* [Migration](Migration)
+* [Greek data pack](Greek-Datapack)
+
+### 中文
+* [首页](zh-Home)
+* [概览](zh-Overview)
+* [数据包](zh-Data-Packs)
+* [神祇](zh-Deities)
+* [神坛](zh-Altars)
+* [供品与献祭](zh-Offerings-and-Sacrifices)
+* [恩赐](zh-Perks)
+* [恩宠与命令](zh-Favor)
+* [迁移](zh-Migration)
+* [希腊数据包](zh-Greek-Datapack)
