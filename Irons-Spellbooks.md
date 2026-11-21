@@ -38,7 +38,7 @@ The modifier is removed when the favor level leaves the range or the deity is lo
 
 ## Limits
 
-* Offerings have `maxuses`, `restocks` and `cooldown`; spell events do not have a max-uses limit.
+* Offerings have `maxuses`, `restocks` and `cooldown`; spell conditions accept an optional `maxuses` cap (omitted or <= 0 = unlimited).
 * Spell perks use the normal perk `cooldown` / `cooldown_category` (and `chance`) as a throttle. `"cooldown": 0` means unlimited.
 * Per-hit damage thresholds are supported; a cumulative "every X total damage" design would need a persistent counter and is not built in.
 

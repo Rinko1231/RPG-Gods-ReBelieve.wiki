@@ -38,7 +38,7 @@
 
 ## 限额
 
-* 供品有 `maxuses`、`restocks` 和 `cooldown`；法术事件本身没有次数上限。
+* 供品有 `maxuses`、`restocks` 和 `cooldown`；法术条件可以设置可选的 `maxuses` 次数上限（不写或 <= 0 表示无限）。
 * 法术恩赐用恩赐的 `cooldown` / `cooldown_category`（以及 `chance`）限流；`"cooldown": 0` 表示不限。
 * 支持“每次命中达到多少伤害”的阈值设计；若要“累计造成 X 点伤害加 1 点”，需要持久化计数器，目前没有内置。
 
